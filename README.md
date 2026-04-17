@@ -93,10 +93,13 @@ To contribute, fork this repository, add your new resource and submit a PR. For 
 * [Alpine Typewrite - Add a typewriter animation to any HTML element](https://github.com/marcreichel/alpine-typewriter)
 * [Alpine AJAX - Tools to build AJAX-powered components and UI](https://github.com/imacrayon/alpine-ajax)
 * [Norska - Create interactive Three.js scenes directly with Alpine](https://github.com/Plumie/Norska)
+* [Alpine Remote Component - Plugin for creating reusable components by loading HTML from URLs or template IDs](https://alpine-remote-component.netlify.app/)
+* [Alpine-Forms - A form management plugin with schema validation](https://mhsiddiqui.github.io/alpine-forms/)
 
 ## UI Frameworks
 
 * [Vimesh UI - Agile UI framework for Alpine.js](https://github.com/vimeshjs/vimesh-ui)
+* [Litewind-alpine - UI component collection built with Alpine and Tailwind](https://litewind-alpine.netlify.app/)
 
 ## Other
 
