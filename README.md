@@ -96,6 +96,7 @@ To contribute, fork this repository, add your new resource and submit a PR. For 
 
 ## UI Frameworks
 
+* [Slate](https://github.com/electrikhq/slate) - shadcn-inspired Blade UI kit for Laravel built with Alpine.js and Tailwind CSS v4
 * [Vimesh UI - Agile UI framework for Alpine.js](https://github.com/vimeshjs/vimesh-ui)
 
 ## Other
